@@ -76,9 +76,6 @@
 [submodule "ComfyUI-IC-Light"]
 	path = ComfyUI-IC-Light
 	url = https://github.com/kijai/ComfyUI-IC-Light.git
-[submodule "ComfyUI-Manager"]
-	path = ComfyUI-Manager
-	url = https://github.com/ltdrdata/ComfyUI-Manager.git
 [submodule "was-node-suite-comfyui"]
 	path = was-node-suite-comfyui
 	url = https://github.com/ltdrdata/was-node-suite-comfyui.git
